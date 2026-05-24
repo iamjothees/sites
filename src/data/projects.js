@@ -45,6 +45,15 @@ export const projects = [
     description: 'Course platform with instructor spotlight, curriculum grid, and student progress tracking system.',
   },
   {
+    name: 'Ooty Cab Service',
+    dir: 'ooty-cab-service',
+    tagline: 'Explore Ooty in Comfort',
+    industry: 'Travel',
+    tag: 'Website',
+    color: '#f5a623',
+    description: 'Premium cab service with local sightseeing, airport transfers, railway pickup, and point-to-point travel in Ooty.',
+  },
+  {
     name: 'Wanderlust',
     dir: 'travel-agency',
     tagline: 'Discover Your Next Adventure',
