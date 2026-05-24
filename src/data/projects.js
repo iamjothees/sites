@@ -45,6 +45,15 @@ export const projects = [
     description: 'Course platform with instructor spotlight, curriculum grid, and student progress tracking system.',
   },
   {
+    name: 'Madurai Tour Planner',
+    dir: 'madurai-tour-planner',
+    tagline: 'Stay + Cab + Guide',
+    industry: 'Travel',
+    tag: 'Website',
+    color: '#e8b923',
+    description: 'Complete Madurai tour planning with hotel stays, cab service, and expert local guides — book individually or as a package.',
+  },
+  {
     name: 'Ooty Cab Service',
     dir: 'ooty-cab-service',
     tagline: 'Explore Ooty in Comfort',
