@@ -41,7 +41,7 @@ export const projects = [
     tagline: 'Master New Skills',
     industry: 'EdTech',
     tag: 'Website',
-    color: '#7C3AED',
+    color: '#A78BFA',
     description: 'Course platform with instructor spotlight, curriculum grid, and student progress tracking system.',
   },
   {

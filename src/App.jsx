@@ -21,21 +21,16 @@ function App() {
       })
     }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' })
 
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el))
+    document.querySelectorAll('.reveal').forEach(el => {
+      const rect = el.getBoundingClientRect()
+      if (rect.top < window.innerHeight + 50 && rect.bottom > -50) {
+        el.classList.add('active')
+      }
+      observer.observe(el)
+    })
 
     return () => observer.disconnect()
-  }, [])
-
-  useEffect(() => {
-    window.addEventListener('load', () => {
-      document.querySelectorAll('.reveal').forEach(el => {
-        const rect = el.getBoundingClientRect()
-        if (rect.top < window.innerHeight + 50) {
-          el.classList.add('active')
-        }
-      })
-    })
-  }, [])
+  }, [activeFilter])
 
   return (
     <>
@@ -105,9 +100,15 @@ function Header() {
       </div>
       <div className="header-right">
         <SocialLinks variant="icon" />
-        <a href="https://joecodes.in" target="_blank" rel="noopener" className="back-btn">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-          Back to joecodes.in
+        <a
+          href="http://joecodes.in"
+          className="back-btn"
+          aria-label="Back to Core Terminal"
+          title="Back to Core Terminal"
+        >
+          <span className="back-btn-arrow" aria-hidden="true">←</span>
+          <span className="back-btn-text">Back to Core Terminal</span>
+          <span className="back-btn-compact" aria-hidden="true">Terminal</span>
         </a>
       </div>
     </header>
